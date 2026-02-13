@@ -147,25 +147,25 @@ Findings:
 
 ## 📈 Transaction Trend Over Time
 
-![Transaction Trend](images/transaction_trend_karnataka.png)
+![Transaction Trend](transaction_trend_karnataka.png)
 
 ---
 
 ## 🥧 Transaction Type Distribution
 
-![Transaction Type Pie](images/transaction_type_pie.png)
+![Transaction Type Pie](txn_type_distribution_maharashtra.png)
 
 ---
 
 ## 🏙️ Population Density Distribution
 
-![District Density](images/district_density_maharashtra.png)
+![District Density](population_density_maharashtra.png)
 
 ---
 
 ## 📱 Device Brand Usage Ratio
 
-![Device Usage](images/device_usage_maharashtra.png)
+![Device Usage](device_usage_maharashtra.png)
 
 ---
 
