@@ -187,11 +187,11 @@ phonepe-digital-analysis/
 ├── projectphonepe.ipynb
 ├── README.md
 ├── district_code_mapping.csv
-├── images/
-│   ├── transaction_trend_karnataka.png
-│   ├── transaction_type_pie.png
-│   ├── district_density_maharashtra.png
-│   └── device_usage_maharashtra.png
+├── transaction_trend_karnataka.png
+├── transaction_type_pie.png
+├── district_density_maharashtra.png
+├── device_usage_maharashtra.png
+
 ```
 
 ---
